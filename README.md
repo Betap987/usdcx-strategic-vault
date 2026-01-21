@@ -10,7 +10,7 @@ Built for the **USDCx on Stacks Builder Challenge** (Jan 19–25, 2026)
 
 ---
 
-## 🎯 What is this?
+##  What is this?
 
 **USDCx Strategic Vault** is a smart contract that makes Stacks an attractive destination for USDCx capital flowing from Ethereum via Circle's xReserve bridge.
 
@@ -18,9 +18,9 @@ Instead of just *bridging and holding*, users can deposit USDCx into strategy-ba
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-### ✅ Three Predefined Strategies
+###  Three Predefined Strategies
 
 | Strategy | Risk | Est. APY | Use Case |
 |--------|------|----------|---------|
@@ -28,7 +28,7 @@ Instead of just *bridging and holding*, users can deposit USDCx into strategy-ba
 | **CONSERVATIVE** | Low | 4% | Stable lending yield |
 | **GROWTH** | Medium | 10% | Liquidity provision |
 
-### ✅ Core Functionality
+###  Core Functionality
 
 - Deposit & withdraw USDCx anytime
 - Emergency withdraw (single transaction)
@@ -38,7 +38,7 @@ Instead of just *bridging and holding*, users can deposit USDCx into strategy-ba
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Cross-Chain Capital Flow
 
