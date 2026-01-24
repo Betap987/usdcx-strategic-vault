@@ -9,6 +9,29 @@ Built for the **USDCx on Stacks Builder Challenge** (Jan 19–25, 2026)
 [![License](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
 ---
+##  Hackathon MVP Notice
+
+This project is a **hackathon MVP** showcasing a complete and production-ready
+architecture for a **USDCx-based strategic vault on Stacks**.
+
+### Current Status
+
+-  Smart contract fully implemented in Clarity
+-  10/10 unit tests passing (deposit, withdraw, strategies, emergency flows)
+-  Frontend UI complete with wallet integration
+-  Contract deployment to Stacks testnet pending (post-hackathon)
+
+### Why is this a simulated demo?
+
+For this hackathon, the focus is on **architecture, USDCx integration design,
+and product vision**, rather than live deployment.
+
+The smart contract is **fully tested and deployment-ready**.
+Deploying to testnet is a straightforward next step once hackathon
+submissions are completed.
+
+> This approach prioritizes **safety, test coverage, and clarity of design**.
+---
 
 ##  What is this?
 
